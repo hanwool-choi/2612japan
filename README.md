@@ -296,6 +296,7 @@
   - 1/1에는 쉬는 곳이 많으니 문 여는 곳을 미리 확인하세요.
 - **저녁:** **기쿠세이다이(마야산) 야경**. '천만 불짜리 야경'으로 불리는 고베 시내와 오사카만 전망입니다. 택시가 편합니다.
 - **장보기·저녁:** 1/1에도 다이에 고베산노미야점과 코요는 10:00~22:00에 엽니다. 정육점은 대부분 쉬니 고베규는 1/1에 여는 식당이나 다음 날 점심으로.
+- 🛍️ **[추가] 돈키호테 산노미야점**(ドン・キホーテ 三宮店, 中央区下山手通2-12-3): 24시간, JR 산노미야역 걸어서 5분, 호텔에서 약 100m. 계산할 때 [LIVE JAPAN 쿠폰](https://livejapan.com/ko/in-kansai/in-pref-hyogo/in-kobe_sannomiya_kitano/spot-lj0063702/coupon/) 바코드를 보여주면 **세전 10,000엔 이상 5%, 30,000엔 이상 7% 할인**(유효 2027.12.31까지). 쿠폰에 적힌 '면세 10%'는 2026.11.1부터 공항에서 환급받는 방식이에요(아래 면세 설명 참고). 1/1 영업은 지도 앱으로 확인하세요.
 - **짐 정리:** 면세품은 영수증과 함께 꺼내기 쉬운 가방에 따로 담아두세요(다음 날 공항에서 체크인 전에 보여줘야 할 수 있음).
 
 ### Day 8: 1/2(토) 오전 고베, 17:35 귀국
@@ -463,6 +464,7 @@
 | 🆕 중화방 마라탕 | 医食同源 中華房 麻辣燙（マーラータン） | 컵(88g) 약 250~270엔. 고구마 전분 당면, 뜨거운 물 붓고 2분. 봉지면 3개입도 있음 |
 | 🆕 페양구 야끼소바 | ペヤング ソースやきそば | 약 230엔 안팎(한정판 참고소매가 214엔+세). 네모난 큰 컵이라 부피가 큼 |
 
+- 🛍️ **[추가] 고베에서 사면:** 1/1 돈키호테 산노미야점은 [쿠폰](https://livejapan.com/ko/in-kansai/in-pref-hyogo/in-kobe_sannomiya_kitano/spot-lj0063702/coupon/)이 있어요(세전 10,000엔 이상 5%, 30,000엔 이상 7% 할인).
 - **면세:** 같은 가게에서 같은 날 세전 5,000엔 이상이면 면세(환급) 대상입니다. 위 일곱 개를 돈키호테에서 한 번에 사도 약 4,000엔이라 조금 모자라요.
 - **라유는 액체**라 기내에 못 가져가요(100ml 초과). 위탁 수하물에 뽁뽁이로 싸서 넣으세요.
 - **한국 입국 검역:** 카레 루와 컵라면은 원재료에 소·돼지 기름(牛脂豚脂)이나 고기(페양구 건더기는 닭고기)가 들어간 제품이 많아요. 농림축산검역본부는 '축산물이 포함된 라면은 검역 대상'이라는 입장이고, 미신고 반입은 최고 1,000만 원 과태료가 부과될 수 있어요. 원재료를 보고 애매하면 입국 때 신고하세요.
@@ -655,6 +657,7 @@
   - 이코마산조 유원지 영업 기간(워커플러스) — https://www.walkerplus.com/spot/ar0729s14610/data.html
   - 비오레 오우치데에스테 딥클레이 세안(FASHIONSNAP) — https://www.fashionsnap.com/article/2026-03-05/kao-biore-ouchide/ · @cosme — https://www.cosme.net/variations/1242022/
   - 숙소 근처 마트(12/14 확인): 라이프 시모데라점 — https://store.lifecorp.jp/detail/west220/ · 라이프 센트럴스퀘어 난바점 — https://store.lifecorp.jp/detail/west219/ · 생선관 구로몬 나카가와(GLTJP) — https://www.gltjp.com/ja/directory/item/19369/ · 할인 스티커 시간(macaroni) — https://macaro-ni.jp/178699
+  - 돈키호테 산노미야점 쿠폰·매장 정보(LIVE JAPAN, 12/14 확인) — https://livejapan.com/ko/in-kansai/in-pref-hyogo/in-kobe_sannomiya_kitano/spot-lj0063702/coupon/
   - 도톤보리 관람차 에비스 타워(돈키호테 공식) — https://donki.com/kanransha · 워커플러스 — https://www.walkerplus.com/spot/ar0727s565576/data.html
   - 살 것 추가분(12/13 확인): 모모야 라유 원재료(마이나비 추천) — https://osusume.mynavi.jp/articles/306/ · 가격(tokubai) — https://tokubai.co.jp/news/articles/7809 · 중화방 마라탕(All About) — https://allabout.co.jp/gm/gc/515168/ · 페양구 참고가(일본식량신문) — https://news.nissyoku.co.jp/foodsnews/241206-07 · 라면 검역 입장(비즈한국) — https://www.bizhankook.com/bk/article/28869 · 검역 과태료(농식품부) — https://www.mafra.go.kr/bbs/home/792/578526/artclView.do
   - 캔메이크 쉐이딩 파우더 04(@cosme) — https://www.cosme.net/variations/1027408/ · 쓰루하 — https://shop.tsuruha.co.jp/10135898.html
