@@ -479,7 +479,16 @@
 | 🆕 자와카레 스파이시 블렌드 | ハウス ジャワカレー スパイシーブレンド 191g | 약 400엔 안팎(일반 자와카레 185g이 약 355~370엔). 고형 카레 루 |
 | 🆕 중화방 마라탕 | 医食同源 中華房 麻辣燙（マーラータン） | 컵(88g) 약 250~270엔. 고구마 전분 당면, 뜨거운 물 붓고 2분. 봉지면 3개입도 있음 |
 | 🆕 페양구 야끼소바 | ペヤング ソースやきそば | 약 230엔 안팎(한정판 참고소매가 214엔+세). 네모난 큰 컵이라 부피가 큼 |
-| [추가] 안약 **로토 지 프로 d** (검은 상자) | ロートジープロd（12mL・黒い箱） | 약 700~900엔(가게마다 다름). 부탁받은 '시원하고 충혈에 좋은 검은색 일본 안약'. 로토 지 시리즈 중 가장 시원하고 충혈 완화 성분(테트라히드로졸린) 함유. 콘택트렌즈 낀 채로 넣지 말 것 |
+| [추가] 안약 **산테 FX 네오** | サンテFXネオ（12mL） | 약 330엔부터(가게마다 다름). 부탁받은 '시원하고 충혈에 좋은 일본 안약'. 시원함 5, 충혈 완화 성분(테트라히드로졸린) 함유. 소프트렌즈 낀 채로 넣지 말 것 |
+
+**산테 FX 4종 구분** (이름이 비슷하니 상자 이름 확인. 상자 색은 공식 자료에 나와 있지 않아요)
+
+| 종류 | 일본어 | 시원함 | 효능 | 충혈 수축 성분 | 렌즈 |
+|---|---|---|---|---|---|
+| **네오 ← 이거 사기** | サンテFXネオ | 5 | 눈 피로 · 충혈 · 가려움 | 있음 | 소프트렌즈 낀 채로 X |
+| V플러스 | サンテFX Vプラス | 5+ (산텐 제품 중 최강) | 심한 피로. 네오 성분 + 비타민B6. 약 767엔 | 있음 | 소프트렌즈 낀 채로 X |
+| AL | サンテFX AL | 5+ | 꽃가루 · 먼지 때문의 가려움 | 없음 | 렌즈 낀 채로 X |
+| 콘택트 | サンテFX コンタクト | 5 | 렌즈 낀 눈의 불편함 · 피로 | 없음 | 하드 · 소프트 모두 가능 (컬러렌즈 제외) |
 
 **[추가] 과자·간식 (돈키호테, 12/16 추가)**
 
@@ -710,6 +719,7 @@
   - 세잔느 래스팅스테이 립컬러(@cosme) — https://www.cosme.net/products/10275644/ · 크리에이트SD — https://netshop.create-sd.co.jp/shop/g/g4939553530350/
   - [추가] 과자·간식(12/16 확인): 메이지 멜티키스 2026 겨울(메이지 공식) — https://www.meiji.co.jp/corporate/pressrelease/2026/10_09/ · 실판매가(pricey) — https://www.pricey.jp/web/articles/2219 · 부르봉 생초콜릿(일본식량신문) — https://news.nissyoku.co.jp/foodsnews/261028-04-01 · 칸로 무설탕 과일 목캔디(칸로 공식) — https://kanro.jp/en/products/6675757170893 · 베르데 토스트 스프레드(Green Beans) — https://greenbeans.com/products/14562452232123/details · 칼디 레모네이드 베이스(yomuno) — https://yomuno.jp/posts/114930 · 카키노타네 초코큐브(yomuno) — https://yomuno.jp/posts/110455 · 칼디 난바점(에키텐) — https://www.ekiten.jp/shop_6015242/review/
   - [추가] 고베 숙소 근처 맛집(12/17 확인): Wanderlog 고베 맛집 목록(구글 별점·리뷰 수) — https://wanderlog.com/list/geoCategory/73990/restaurants · https://wanderlog.com/list/geoCategory/70421 · https://wanderlog.com/list/geoCategory/808 · https://wanderlog.com/list/geoCategory/81129 · 모리야 본점(구루나비) — https://r.gnavi.co.jp/k062100/ · 이시다 본점(구루나비) — https://r.gnavi.co.jp/c192803/ · 사이 다이닝(히토사라) — https://hitosara.com/0006008693/food.html · 우오세 총본점(구루나비) — https://r.gnavi.co.jp/c313300/
+  - [추가] 안약 산테 FX(12/20 확인): 산텐 공식 제품 페이지(네오·V플러스·AL·콘택트) — https://www.santen.com/jp/healthcare/eye/products/otc/ · 가격 크리에이트SD — https://netshop.create-sd.co.jp/shop/g/g4987084410443/
   - 지도: 국토지리원 주소 검색·지리원 타일 — https://maps.gsi.go.jp/development/ichiran.html
 - 라쿠텐 트래블: 일본 렌터카 겨울용 타이어 — https://travel.rakuten.com/cars/contents/default/ko-kr/special/studless/
 - 일본정부관광국: 일본에서 렌터카 — https://www.japan.travel/ko/plan/getting-around/cars/
