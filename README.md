@@ -479,6 +479,10 @@
 | ㊴ | **다이슈 스키야키 호쿠토 GEMS 난바점** (大衆すき焼き 北斗) | 스키야키 | 4.7 (약 1,900) | 약 900m · 難波3-7-19 GEMSなんば 7F | 06-6567-9960 |
 | ㊵ | **간코 스시 도톤보리점** (がんこ寿司 道頓堀店) | 초밥·해산물 | 4.7 (약 3,100) | 약 1km · 道頓堀1-8-24 | 050-1720-2721 |
 
+- 🥩 **[추가] 야키니쿠 ㊹ 이치마사** (板前焼肉 一雅, 中央区宗右衛門町1-8, 12/23 추가): 오사카에서 유명하다고 해서 넣은 후보예요. 숙소에서 약 800m, 도톤보리 관람차(돈키호테)에서 약 300m라 12/28 관람차 전에 먹기 좋아요. 위 표 기준(구글 4.5·리뷰 500개)은 확인하지 못했어요.
+  - 메뉴: 대표 메뉴인 특선 두꺼운 소금 우설(탄스테이크) 2,950엔, 특선 칼비 2,250엔, 특선 로스 2,500엔. 평균 약 6,000엔.
+  - 영업: 월·수~일 17:00~23:00(음식 마지막 주문 22:00), 화요일과 둘째·넷째 수요일 휴무라 12/28(월)은 영업일이에요. 고기가 떨어지면 일찍 닫고, 붐비면 2시간제예요.
+  - 예약: 인터넷 예약을 받지 않아 **전화 06-4708-2989**로만 해요. 40석, 카드·페이페이 가능, 한국어 메뉴 있음. 연말 영업은 전화로 확인하세요.
 - 거리는 국토지리원 주소 검색으로 잰 직선거리예요.
 - ㉟ 바로 옆 구로몬 시장의 **마구로야 구로긴**(참치, 4.6·리뷰 약 1,400)도 기준을 넘지만 시장 가게라 저녁엔 닫았을 수 있어서 빼고, 12/30 아침 구로몬 시장에서 들러 보세요.
 
@@ -777,6 +781,7 @@
   - 세잔느 래스팅스테이 립컬러(@cosme) — https://www.cosme.net/products/10275644/ · 크리에이트SD — https://netshop.create-sd.co.jp/shop/g/g4939553530350/
   - [추가] 과자·간식(12/16 확인): 메이지 멜티키스 2026 겨울(메이지 공식) — https://www.meiji.co.jp/corporate/pressrelease/2026/10_09/ · 실판매가(pricey) — https://www.pricey.jp/web/articles/2219 · 부르봉 생초콜릿(일본식량신문) — https://news.nissyoku.co.jp/foodsnews/261028-04-01 · 칸로 무설탕 과일 목캔디(칸로 공식) — https://kanro.jp/en/products/6675757170893 · 베르데 토스트 스프레드(Green Beans) — https://greenbeans.com/products/14562452232123/details · 칼디 레모네이드 베이스(yomuno) — https://yomuno.jp/posts/114930 · 카키노타네 초코큐브(yomuno) — https://yomuno.jp/posts/110455 · 칼디 난바점(에키텐) — https://www.ekiten.jp/shop_6015242/review/
   - [추가] 고베 숙소 근처 맛집(12/17 확인): Wanderlog 고베 맛집 목록(구글 별점·리뷰 수) — https://wanderlog.com/list/geoCategory/73990/restaurants · https://wanderlog.com/list/geoCategory/70421 · https://wanderlog.com/list/geoCategory/808 · https://wanderlog.com/list/geoCategory/81129 · 모리야 본점(구루나비) — https://r.gnavi.co.jp/k062100/ · 이시다 본점(구루나비) — https://r.gnavi.co.jp/c192803/ · 사이 다이닝(히토사라) — https://hitosara.com/0006008693/food.html · 우오세 총본점(구루나비) — https://r.gnavi.co.jp/c313300/
+  - [추가] 야키니쿠 이치마사(핫페퍼) — https://www.hotpepper.jp/strJ000723603/
   - [추가] 12/23 릴스 코스 · 고베규 런치: 모리야 본점 런치 — https://r.gnavi.co.jp/k062100/lunch/ · 로열 모리야 메뉴 — https://r.gnavi.co.jp/k062102/menu1/ · 이시다 본점 런치 — https://r.gnavi.co.jp/c192803/lunch/ · 레드 원 — https://restaurant.ikyu.com/107261/ · 노블 우루스 — https://restaurant.ikyu.com/114660/ · 영국관 — https://www.ijinkan.net/?p=5823 · 이진칸 요금 — https://www.ijinkan.net/ticket · 고베 포트타워 — https://www.kobe-port-tower.com/
   - [추가] 안약 산테 FX(12/20 확인): 산텐 공식 제품 페이지(네오·V플러스·AL·콘택트) — https://www.santen.com/jp/healthcare/eye/products/otc/ · 가격 크리에이트SD — https://netshop.create-sd.co.jp/shop/g/g4987084410443/
   - [추가] 시세이도 파운데이션(12/20 확인): 일본 가격·색 목록(마키아) — https://maquia.hpplus.jp/cosme/163720/ · 110 Alabaster 설명(시세이도 영국) — https://www.shiseido.co.uk/gb/en/shiseido-revitalessence-skin-glow-foundation-spf-30-729238193420.html
