@@ -187,11 +187,12 @@
 - **11:30** 까르띠에(쿼츠 신사이바시, 11:30 오픈) → 불가리(같은 건물) → 점심 → 셀린느 미도스지
   - 🍽️ **[추가] 점심 후보:** ① **규카츠 모토무라 도톤보리점**. 쿼츠 신사이바시에서 신사이바시스지 상점가를 따라 남쪽으로 약 680m(걸어서 약 9분)이고, 먹고 나서 셀린느 미도스지까지 약 330m(약 5분) 되돌아오면 됩니다. 1인 약 1,500엔, 예약 안 받는 곳이라 점심 피크는 줄을 설 수 있어요. [추가] 14시는 피크를 피한 시간이지만 연말 일요일이라 줄이 있을 수 있으니, 불가리가 길어지면 한 명이 먼저 가서 줄을 서고, **줄이 30분 넘으면 아래 우시마루로** 가세요(12/23).
     - 또는 ⑯ **우시마루 신사이바시**(셀린느에서 약 190m). 다만 주말 점심 영업은 사이트마다 달라(12:00 또는 16:00 오픈) 전화(06-6224-0259)로 확인하고, 무제한 코스는 100분이라 셀린느가 늦어질 수 있어요.
-    - 🍽️ **[변경] 다른 점심 후보(구글 4.5 이상, 평점 높은 순, 신사이바시역 걸어서 3~8분, 12/23 Wanderlog 기준).** 영업시간·일요일 점심은 지도 앱에서 확인하세요.
-      - ㊻ **팔라펠 사바바**(Falafel Sababa, 西心斎橋2-17-13): 팔라펠(병아리콩 튀김) 피타, 중동 요리. 구글 4.8(리뷰 약 900)
-      - ㊼ **피자 바 풀하우스**(Pizza Bar Fullhouse, 西心斎橋2-13-1): 화덕 피자. 구글 4.7(리뷰 약 1,300). 1인 1음료 필수라는 후기
+    - 🍽️ **[변경] 다른 점심 후보(메뉴 다 다르게, 구글 평점 높은 순, 신사이바시역 걸어서 2~8분, 일요일 14시 영업, 12/23 Wanderlog 기준).** 오코노미야키는 12/26 저녁에 먹어서 뺐어요.
       - ㊽ **크리터즈 버거**(クリッターズバーガー, 西心斎橋1-10-35): 베이컨·치즈·에그 버거. 구글 4.5(리뷰 약 1,600). 06-4963-9840
-      - ㊾ **비스트로 당주**(Bistrot d'Anjou, 心斎橋筋2-6-18 B1): 프렌치 비스트로 런치 세트. 구글 4.5(리뷰 약 600)
+      - ㊻ **긴자 오노데라 회전초밥**(廻転鮨 銀座おのでら 大阪店, 西心斎橋2-1-3 B1F, 다이마루 건너편): 고급 회전초밥. 매일 11:00–22:00. 구글 4.4(리뷰 약 2,000). 06-6575-7740
+      - ㊼ **이치란 신사이바시점**(一蘭 心斎橋店, 心斎橋筋1-3-29): 돈코츠 라멘. 일요일 10:00–22:00. 구글 4.4(리뷰 약 2,700)
+      - ㊾ **모리모토**(中華旬彩 森本, 心斎橋筋1-4-14 B1F): 딤섬 모둠 런치, 중식. 일요일 점심 11:30–15:00(마지막 주문 14:30), 수요일 휴무. 구글 4.3(리뷰 약 700). 06-6252-6022
+      - ㊿ **홋쿄쿠세이 본점**(北極星 心斎橋本店, 西心斎橋2-7-27): 1922년 오므라이스 원조집, 다다미방. 매일 11:30–21:30. 구글 4.2(리뷰 약 5,900). 06-6211-7829
 - **16:00** 택시로 호텔에 돌아가 쇼핑백을 객실 금고에 두고 쉬기
 - 🍽️ **[변경] 18:00 쉐라톤 호텔 디너 (예약 완료):** 쉐라톤 미야코 호텔 오사카 안에서 먹어요(12/17 변경). 그래서 전에 이날 저녁 후보로 넣어 둔 난바·우메다 가게(③④⑤⑪⑬⑭⑯⑰⑱⑲⑳㉑㉒)는 이날 일정에서 뺐어요. 아래 맛집 표에는 그대로 있어요.
 - **19:30** ✨ **미도스지 일루미네이션:** 디너 후 긴테쓰로 오사카우에혼마치 → 오사카난바(2정거장) → 난바 쪽 끝에서 미도스지를 따라 북쪽으로 신사이바시 → 혼마치 → 요도야바시까지 걷기. 약 3km, 사진 찍으며 50~60분
@@ -800,7 +801,7 @@
   - [추가] 시세이도 파운데이션(12/20 확인): 일본 가격·색 목록(마키아) — https://maquia.hpplus.jp/cosme/163720/ · 110 Alabaster 설명(시세이도 영국) — https://www.shiseido.co.uk/gb/en/shiseido-revitalessence-skin-glow-foundation-spf-30-729238193420.html
   - [추가] 에어비앤비 근처 저녁(12/21 확인): Wanderlog 닛폰바시 해산물 — https://wanderlog.com/list/geoCategory/255014/best-seafood-restaurants-in-nippombashi · 닛폰바시 초밥 — https://wanderlog.com/list/geoCategory/409960/best-sushi-restaurants-and-sushi-bars-in-nippombashi · 닛폰바시 맛집 — https://wanderlog.com/list/geoCategory/198670/ · 난바 맛집 — https://wanderlog.com/list/geoCategory/198508/where-to-eat-best-restaurants-in-namba · 난바 저녁 — https://wanderlog.com/list/geoCategory/367540/best-restaurants-to-have-dinner-in-namba
   - [변경] 교토 헤어 세트: 퍼스트 기온본점 핫페퍼 뷰티 — https://beauty.hotpepper.jp/slnH000175943/ (로라 본점 — https://beauty.hotpepper.jp/slnH000440774/ 은 취소)
-  - [변경] 12/27 점심 다른 후보(구글 평점, Wanderlog) — https://wanderlog.com/list/geoCategory/206986 · https://wanderlog.com/list/geoCategory/488706
+  - [변경] 12/27 점심 다른 후보(구글 평점, Wanderlog) — https://wanderlog.com/place/details/9304377 · https://wanderlog.com/place/details/55790 · https://wanderlog.com/place/details/5954825 · https://wanderlog.com/place/details/406226 · https://onodera-group.com/kaitensushi-osaka/
   - [추가] 12/26·12/29 저녁(12/23 확인): 하쓰세(구루나비) — https://r.gnavi.co.jp/k840301/ · 후로시키(핫페퍼) — https://www.hotpepper.jp/strJ003715136/ · 기슈 사카나야(구루나비) — https://r.gnavi.co.jp/chau53t10000/ · 오코노미야키 후보(타베로그 정리) — https://tabelog.com/matome/12842/
   - 지도: 국토지리원 주소 검색·지리원 타일 — https://maps.gsi.go.jp/development/ichiran.html
 - 라쿠텐 트래블: 일본 렌터카 겨울용 타이어 — https://travel.rakuten.com/cars/contents/default/ko-kr/special/studless/
